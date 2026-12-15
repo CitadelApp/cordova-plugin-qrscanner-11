@@ -1,0 +1,15 @@
+version: 2
+# Fork of a Cordova plugin used by citadel-mobile. Security updates only: they
+# are turned on in the repo settings, and the limit of 0 turns off version updates.
+# Most alerts concern the build and test tooling, which is not shipped in the app.
+updates:
+  - package-ecosystem: npm
+    directory: /
+    schedule:
+      interval: weekly
+    open-pull-requests-limit: 0
+    groups:
+      npm-security:
+        applies-to: security-updates
+        patterns:
+          - "*"
